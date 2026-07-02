@@ -3,17 +3,13 @@ import * as React from "react";
 import { IconSvgProps } from "@/types";
 import Image from "next/image";
 
-export const Logo: React.FC<IconSvgProps> = ({
-  size = 36,
-  height,
-  ...props
-}) => (
-  <Image 
-    src="https://i.imgur.com/C2fTKQ1.png"
-    alt="Logo"
-    height={size || height}
-    width={size || height}
-    {...props}
+export const Logo: React.FC<IconSvgProps> = ({ size = 36, className }) => (
+  <Image
+    alt="Veloce logo"
+    className={className}
+    height={size}
+    src="/logo.png"
+    width={size}
   />
 );
 

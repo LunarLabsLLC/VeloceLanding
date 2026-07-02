@@ -553,7 +553,7 @@ export default function CareersPage() {
                           disabled={submitStatus === 'submitting'}
                           className={buttonStyles({
                             size: "lg",
-                            radius: "xl",
+                            radius: "lg",
                             className: "relative bg-primary-500 text-white hover:bg-primary-600"
                           })}
                         >
